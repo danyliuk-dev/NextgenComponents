@@ -1,3 +1,4 @@
+@inject NavigationManager Navigation
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><base href="/" /><link rel="stylesheet" href="_content/NextgenComponents.Blazor/nextgen.css" /><link rel="stylesheet" href="gallery.css" /><HeadOutlet @rendermode="InteractiveServer" /></head>
+<html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><base href="@(new Uri(Navigation.BaseUri).AbsolutePath)" /><link rel="stylesheet" href="_content/NextgenComponents.Blazor/nextgen.css" /><link rel="stylesheet" href="gallery.css" /><HeadOutlet @rendermode="InteractiveServer" /></head>
 <body><Routes @rendermode="InteractiveServer" /><script src="_framework/blazor.web.js"></script></body></html>

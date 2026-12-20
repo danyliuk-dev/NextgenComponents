@@ -5,6 +5,7 @@ builder.Services.AddRazorComponents().AddInteractiveServerComponents();
 builder.Services.AddHttpClient();
 builder.Services.AddCors(options=>options.AddPolicy("GroupedInventoryDemo",policy=>policy.WithOrigins("http://127.0.0.1:5181").WithMethods("POST").WithHeaders("Content-Type")));
 var app = builder.Build();
+app.UsePathBase("/preview/components");
 app.UseCors();
 BlazorGallery.GroupedInventoryApi.Map(app);
 BlazorGallery.RangeInventoryApi.Map(app);
