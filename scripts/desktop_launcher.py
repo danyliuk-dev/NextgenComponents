@@ -197,7 +197,7 @@ def launch(destination, open_browser, desktop=False):
         fcntl.flock(lock, fcntl.LOCK_EX)
         if desktop or destination in {'home', 'blazor'}:
             blazor = ROOT / 'examples/BlazorGallery'
-            dll = blazor / 'bin/Debug/net10.0/BlazorGallery.dll'
+            dll = blazor / 'bin/Debug/net11.0/BlazorGallery.dll'
             if not dll.exists():
                 subprocess.run(['dotnet', 'build', str(blazor), '-m:1'], cwd=ROOT, check=True)
             start('blazor', ['dotnet', str(dll), '--urls', 'http://127.0.0.1:5180'], blazor, 'http://127.0.0.1:5180/', 'NEXTGEN COMPONENTS')
